@@ -1,7 +1,6 @@
 # Lesson 01: When work piles up, find out whether it is a roadblock or a bottleneck.
 
 **Role and years:** Airfreight Accountant at a global freight forwarder, San Francisco, 2017 to 2019
-**Status:** DRAFT. Nathan confirms the wording.
 
 ## The short version
 

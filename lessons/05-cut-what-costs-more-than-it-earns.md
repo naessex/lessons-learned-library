@@ -1,7 +1,6 @@
 # Lesson 05: Cut the products that cost more than they earn, even when they sell.
 
 **Role and years:** FP&A Director and Chairman of the Board at a small green energy startup, 2012 to 2015
-**Status:** DRAFT. Nathan confirms the wording.
 
 ## The short version
 

@@ -1,7 +1,6 @@
 # Lesson 03: A good self-service tool shrinks the help desk queue better than a faster help desk.
 
 **Role and years:** QA Ops Specialist to Senior and Lead Ops Specialist, Mortgage, at a West Coast regional bank, before and after its acquisition by another bank, 2013 to 2016
-**Status:** DRAFT. Nathan confirms the wording.
 
 ## The short version
 

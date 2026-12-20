@@ -1,7 +1,6 @@
 # Lesson 04: Automate the report people wait a week for, and deliver it in the format they already use.
 
 **Role and years:** Senior Data Analyst at a freight payment processor, 2022 to 2026
-**Status:** DRAFT. Nathan confirms the wording.
 
 ## The short version
 

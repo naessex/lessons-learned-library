@@ -1,7 +1,6 @@
 # Lesson NN: the lesson in one sentence
 
 **Role and years:** [role] at [employer type, such as "a regional bank"], [years]
-**Status:** DRAFT
 
 ## The short version
 
