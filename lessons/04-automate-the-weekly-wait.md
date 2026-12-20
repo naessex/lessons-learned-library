@@ -3,6 +3,12 @@
 **Role and years:** Senior Data Analyst at a freight payment processor, 2022 to 2026
 **Status:** DRAFT. Nathan confirms the wording.
 
+## The short version
+
+- **Situation:** Recurring customer spend reports were built by hand, one customer at a time.
+- **Complication:** A full cycle took a week.
+- **Resolution:** Automated Python pipelines now produce more than 40 recurring reports on schedule, still in Excel, and manual reporting time went down by 97%.
+
 ## What happened
 
 Recurring customer spend reports were built by hand, one customer at a time, and a full cycle took a week. I replaced the manual process with automated Python pipelines that produce more than 40 recurring reports on schedule, plus a small interface for adding a new customer and choosing how often they get the report. Manual reporting time went down by 97%. The reports stayed as Excel workbooks, because that is what the recipients used.

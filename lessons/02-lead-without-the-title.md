@@ -1,7 +1,13 @@
-# Lesson 02: Lead the work before you hold the title, and train the person who takes the role.
+# Lesson 02: Lead without the title, and train the person who takes the role.
 
 **Role and years:** Airfreight Accountant at a global freight forwarder, San Francisco, 2017 to 2019
 **Status:** DRAFT. Nathan confirms the wording.
+
+## The short version
+
+- **Situation:** I joined as an air freight coordinator with no logistics experience.
+- **Complication:** The air import supervisor left, and no one was setting the plan for the department.
+- **Resolution:** I ran the department, wrote a weekly work plan around each person's skills and trained the new supervisor when the company hired one.
 
 ## What happened
 

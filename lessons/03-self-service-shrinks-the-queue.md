@@ -3,6 +3,12 @@
 **Role and years:** QA Ops Specialist to Senior and Lead Ops Specialist, Mortgage, at a West Coast regional bank, before and after its acquisition by another bank, 2013 to 2016
 **Status:** DRAFT. Nathan confirms the wording.
 
+## The short version
+
+- **Situation:** A three-person help desk answered tickets from loan officers, loan processors and branch staff.
+- **Complication:** Many tickets were the same calculation or the same question, asked again and again.
+- **Resolution:** Guides, worksheets, calculators and a knowledge base let people answer the question themselves, and inbound ticket volume went down.
+
 ## What happened
 
 I led a three-person help desk that answered tickets from loan officers, loan processors and branch staff. Many tickets were the same calculation or the same question. I built quick reference guides, worksheets, tutorials and calculators, and a knowledge base of troubleshooting guides, workflows and service levels. Loan officers and processors could then run the calculations themselves, and inbound ticket volume went down.
