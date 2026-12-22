@@ -1,6 +1,6 @@
-# These are the lessons I took from real projects, each opening with a short situation, complication and resolution, then what happened, what I learned and what I do now, so another team can use the method.
+# Lessons Learned Library
 
-Each lesson comes from a role on my resume. Each employer is described by its type, such as "a global freight forwarder" or "a regional bank," and never by its name. The facts are the ones on my resume, and nothing here uses an employer's internal data. The point of each lesson is the method, not the company.
+These are the lessons I took from real projects. I start with a TLDR section, then describe what happened, what I learned and what I do now, so I can update best practices. Each lesson comes from a role I've held. Each employer is described by its type, such as "a global freight forwarder" or "a regional bank." The point is to unpack the lesson, rather than fixate on the company.
 
 ## The lessons
 
